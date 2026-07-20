@@ -67,9 +67,33 @@ const observer = new IntersectionObserver(
 
 document.querySelectorAll(".reveal").forEach((element) => observer.observe(element));
 
-document.querySelector("[data-print-resume]").addEventListener("click", () => window.print());
+const resumeModal = document.querySelector("[data-resume-modal]");
+const resumeModalOpen = document.querySelector("[data-resume-modal-open]");
+const resumeModalCloseButtons = resumeModal.querySelectorAll("[data-resume-modal-close]");
 
-document.querySelector("[data-placeholder-link]").addEventListener("click", (event) => {
+const closeResumeModal = () => {
+  resumeModal.close();
+};
+
+resumeModalOpen.addEventListener("click", () => {
+  resumeModal.showModal();
+  document.body.classList.add("resume-modal-open");
+});
+
+resumeModalCloseButtons.forEach((button) => {
+  button.addEventListener("click", closeResumeModal);
+});
+
+resumeModal.addEventListener("click", (event) => {
+  if (event.target === resumeModal) closeResumeModal();
+});
+
+resumeModal.addEventListener("close", () => {
+  document.body.classList.remove("resume-modal-open");
+  resumeModalOpen.focus();
+});
+
+document.querySelector("[data-placeholder-link]")?.addEventListener("click", (event) => {
   event.preventDefault();
   window.alert("Add your LinkedIn profile URL in index.html before publishing.");
 });
