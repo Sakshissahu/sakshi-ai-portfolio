@@ -5,8 +5,8 @@
 ### Contact details
 
 - Update `VITE_CONTACT_EMAIL` in `.env`.
-- Replace the placeholder LinkedIn `href="#"` in `index.html`.
-- Confirm the GitHub profile URL in `index.html`.
+- Confirm the LinkedIn and GitHub profile URLs in `index.html`.
+- Replace `public/Sakshi_Sahu_AI_ML_Resume.pdf` whenever the resume changes.
 
 ### Project content
 

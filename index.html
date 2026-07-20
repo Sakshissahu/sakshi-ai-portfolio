@@ -1,20 +1,38 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Portfolio of Sakshi Sahu, an AI/ML developer building practical RAG, computer vision, forecasting, and data engineering systems."
-    />
-    <meta name="theme-color" content="#0a0a0b" />
-    <meta property="og:title" content="Sakshi Sahu — AI/ML Developer" />
-    <meta
-      property="og:description"
-      content="AI systems engineered for real-world decisions."
-    />
-    <meta property="og:type" content="website" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Sakshi Sahu, an AI/ML Developer building secure enterprise RAG, forecasting, computer vision, and data engineering systems.">
+    <meta name="theme-color" content="#0a0a0b">
+    <link rel="canonical" href="https://sakshissahu.github.io/sakshi-ai-portfolio/">
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+    <meta property="og:title" content="Sakshi Sahu — AI/ML Developer">
+    <meta property="og:description" content="Secure RAG, forecasting, computer vision, and data engineering systems built for real operations.">
+    <meta property="og:type" content="profile">
+    <meta property="og:url" content="https://sakshissahu.github.io/sakshi-ai-portfolio/">
+    <meta property="og:image" content="https://sakshissahu.github.io/sakshi-ai-portfolio/og-card.svg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Sakshi Sahu — AI/ML Developer">
+    <meta name="twitter:description" content="Applied AI systems engineered for real-world decisions.">
+    <meta name="twitter:image" content="https://sakshissahu.github.io/sakshi-ai-portfolio/og-card.svg">
     <title>Sakshi Sahu — AI/ML Developer</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Sakshi Sahu",
+        "jobTitle": "AI/ML Developer",
+        "url": "https://sakshissahu.github.io/sakshi-ai-portfolio/",
+        "email": "mailto:sakshisahu3315@gmail.com",
+        "address": {"@type": "PostalAddress", "addressLocality": "Rajnandgaon", "addressRegion": "Chhattisgarh", "addressCountry": "IN"},
+        "sameAs": [
+          "https://github.com/Sakshissahu",
+          "https://www.linkedin.com/in/sakshi-sahu-667452278/"
+        ],
+        "knowsAbout": ["Retrieval-Augmented Generation", "Machine Learning", "Computer Vision", "Data Engineering", "Forecasting", "Python"]
+      }
+    </script>
     <script type="module" src="/src/main.js"></script>
   </head>
   <body>
@@ -25,18 +43,9 @@
         <span class="brand-mark" aria-hidden="true">SS</span>
         <span class="brand-name">Sakshi Sahu</span>
       </a>
-
-      <button
-        class="nav-toggle"
-        type="button"
-        aria-expanded="false"
-        aria-controls="site-navigation"
-        data-nav-toggle
-      >
-        <span class="sr-only">Toggle navigation</span>
-        <span></span><span></span>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" data-nav-toggle>
+        <span class="sr-only">Toggle navigation</span><span></span><span></span>
       </button>
-
       <nav class="site-nav" id="site-navigation" aria-label="Primary" data-nav>
         <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
@@ -50,130 +59,67 @@
       <section class="hero" id="top" aria-labelledby="hero-title">
         <div class="hero-grid container">
           <div class="hero-copy reveal">
-            <p class="eyebrow"><span></span> AI/ML developer · India</p>
-            <h1 id="hero-title">
-              I build AI systems that turn
-              <span>complex data</span> into clear decisions.
-            </h1>
+            <p class="eyebrow"><span></span> AI/ML Developer · Rajnandgaon, India</p>
+            <h1 id="hero-title">I build AI systems for <span>real operations.</span></h1>
             <p class="hero-intro">
-              From secure RAG pipelines and computer vision to forecasting and
-              production data workflows, I build practical machine learning
-              solutions for real operational problems.
+              AI/ML Developer at ABIS Food &amp; Protein Pvt. Ltd., working across secure enterprise RAG, forecasting, computer vision, and production data workflows—from problem definition through deployment.
             </p>
             <div class="hero-actions">
-              <a class="button button-primary" href="#projects">
-                Explore my work
-                <svg aria-hidden="true" viewBox="0 0 20 20">
-                  <path d="M4 10h12M11 5l5 5-5 5" />
-                </svg>
-              </a>
-              <a class="button button-quiet" href="#contact">Get in touch</a>
+              <a class="button button-primary" href="#projects">Explore my work <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M4 10h12M11 5l5 5-5 5" /></svg></a>
+              <button class="button button-quiet" type="button" data-modal-open="resume-modal">View resume</button>
             </div>
+            <ul class="hero-proof">
+              <li><i></i> Secure on-premise AI</li>
+              <li><i></i> Evidence-led engineering</li>
+              <li><i></i> Product-focused delivery</li>
+            </ul>
           </div>
 
           <div class="signal-visual reveal" aria-hidden="true">
-            <div class="signal-orbit orbit-one"></div>
-            <div class="signal-orbit orbit-two"></div>
-            <div class="signal-orbit orbit-three"></div>
-            <div class="signal-core">
-              <span>AI</span>
-              <small>applied</small>
-            </div>
-            <span class="signal-node node-one"></span>
-            <span class="signal-node node-two"></span>
-            <span class="signal-node node-three"></span>
-            <span class="signal-node node-four"></span>
-            <div class="signal-label label-one">RAG</div>
-            <div class="signal-label label-two">VISION</div>
-            <div class="signal-label label-three">FORECASTING</div>
+            <div class="signal-orbit orbit-one"></div><div class="signal-orbit orbit-two"></div><div class="signal-orbit orbit-three"></div>
+            <div class="signal-core"><span>AI</span><small>applied</small></div>
+            <span class="signal-node node-one"></span><span class="signal-node node-two"></span><span class="signal-node node-three"></span><span class="signal-node node-four"></span>
+            <div class="signal-label label-one">RAG</div><div class="signal-label label-two">VISION</div><div class="signal-label label-three">FORECASTING</div>
           </div>
         </div>
-
-        <div class="capability-strip" aria-label="Core capabilities">
+        <section class="capability-strip" aria-label="Core capabilities">
           <div class="capability-track">
-            <span>Retrieval-augmented generation</span><i></i>
-            <span>Machine learning</span><i></i>
-            <span>Computer vision</span><i></i>
-            <span>Data engineering</span><i></i>
-            <span aria-hidden="true">Retrieval-augmented generation</span><i aria-hidden="true"></i>
-            <span aria-hidden="true">Machine learning</span><i aria-hidden="true"></i>
-            <span aria-hidden="true">Computer vision</span><i aria-hidden="true"></i>
-            <span aria-hidden="true">Data engineering</span>
+            <span>Retrieval-augmented generation</span><i></i><span>Machine learning</span><i></i><span>Computer vision</span><i></i><span>Data engineering</span><i></i>
+            <span aria-hidden="true">Retrieval-augmented generation</span><i aria-hidden="true"></i><span aria-hidden="true">Machine learning</span><i aria-hidden="true"></i><span aria-hidden="true">Computer vision</span><i aria-hidden="true"></i><span aria-hidden="true">Data engineering</span>
           </div>
-        </div>
+        </section>
       </section>
 
       <section class="projects section container" id="projects" aria-labelledby="projects-title">
         <div class="section-heading reveal">
-          <div>
-            <p class="eyebrow"><span></span> Selected projects</p>
-            <h2 id="projects-title">Systems built for the real world.</h2>
-          </div>
-          <p>
-            A selection of work across language models, predictive ML, and
-            vision. Replace the starter outcomes with your final metrics.
-          </p>
+          <div><p class="eyebrow"><span></span> Selected projects</p><h2 id="projects-title">Engineering beyond the model.</h2></div>
+          <p>Case studies covering the problem, constraints, architecture, my contribution, and current outcome—without exposing confidential company information.</p>
         </div>
 
         <div class="project-list">
           <article class="project-card project-featured reveal">
             <div class="project-index">01</div>
             <div class="project-content">
-              <div class="project-meta">
-                <span>Enterprise AI</span>
-                <span>Featured</span>
-              </div>
+              <div class="project-meta"><span>Enterprise AI</span><span>Private project</span></div>
               <h3>Secure Enterprise RAG Assistant</h3>
-              <p>
-                An on-premise knowledge assistant for confidential company
-                documents, designed around grounded answers, multilingual
-                retrieval, and scalable document ingestion.
-              </p>
-              <ul class="tag-list" aria-label="Technologies used">
-                <li>Python</li>
-                <li>RAGFlow</li>
-                <li>Vector Search</li>
-                <li>Docker</li>
-                <li>Local LLMs</li>
-              </ul>
+              <p>An on-premise knowledge assistant for confidential documents, designed around grounded answers, multilingual retrieval, deterministic ingestion, and local-model deployment.</p>
+              <ul class="tag-list"><li>Python</li><li>RAGFlow</li><li>Vector Search</li><li>Docker</li><li>Local LLMs</li></ul>
+              <button class="text-button project-action" type="button" data-modal-open="rag-case">View case study <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M4 10h12M11 5l5 5-5 5" /></svg></button>
             </div>
-            <div class="project-visual rag-visual" aria-hidden="true">
-              <div class="doc-stack"><span></span><span></span><span></span></div>
-              <div class="retrieval-line"></div>
-              <div class="answer-panel">
-                <i></i><i></i><i></i>
-              </div>
-            </div>
+            <div class="project-visual rag-visual" aria-hidden="true"><div class="doc-stack"><span></span><span></span><span></span></div><div class="retrieval-line"></div><div class="answer-panel"><i></i><i></i><i></i></div></div>
           </article>
 
           <article class="project-card reveal">
             <div class="project-index">02</div>
             <div class="project-content">
-              <div class="project-meta"><span>Forecasting</span><span>In progress</span></div>
-              <h3>Regional Price Prediction System</h3>
-              <p>
-                A branch-level daily forecasting system that combines SAP
-                sales, price, inquiry, and ready-for-sale data in a traceable
-                raw-to-clean data pipeline.
-              </p>
-              <ul class="tag-list" aria-label="Technologies used">
-                <li>Python</li>
-                <li>PostgreSQL</li>
-                <li>MLForecast</li>
-                <li>XGBoost</li>
-              </ul>
+              <div class="project-meta"><span>Forecasting</span><span>In development</span></div>
+              <h3>Branch-Level Price Prediction System</h3>
+              <p>A daily forecasting system using SAP RFS, Sales, Inquiry, and Price data across nine branches, supported by governed PostgreSQL raw, clean, and master layers.</p>
+              <ul class="tag-list"><li>Python</li><li>PostgreSQL</li><li>MLForecast</li><li>XGBoost</li><li>SAP Data</li></ul>
+              <button class="text-button project-action" type="button" data-modal-open="forecast-case">View case study <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M4 10h12M11 5l5 5-5 5" /></svg></button>
             </div>
             <div class="project-visual forecast-visual" aria-hidden="true">
-              <svg viewBox="0 0 320 190" preserveAspectRatio="none">
-                <defs>
-                  <linearGradient id="area" x1="0" x2="0" y1="0" y2="1">
-                    <stop offset="0" stop-color="#d8ff5f" stop-opacity=".34" />
-                    <stop offset="1" stop-color="#d8ff5f" stop-opacity="0" />
-                  </linearGradient>
-                </defs>
-                <path class="chart-area" d="M0 163C50 139 69 150 103 115s54-10 88-42 48 19 80-13 49-41 49-41v171H0Z" />
-                <path class="chart-line" d="M0 163C50 139 69 150 103 115s54-10 88-42 48 19 80-13 49-41 49-41" />
-              </svg>
+              <svg viewBox="0 0 320 190" preserveAspectRatio="none"><defs><linearGradient id="area" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#d8ff5f" stop-opacity=".34"/><stop offset="1" stop-color="#d8ff5f" stop-opacity="0"/></linearGradient></defs><path class="chart-area" d="M0 163C50 139 69 150 103 115s54-10 88-42 48 19 80-13 49-41 49-41v171H0Z"/><path class="chart-line" d="M0 163C50 139 69 150 103 115s54-10 88-42 48 19 80-13 49-41 49-41"/></svg>
             </div>
           </article>
 
@@ -181,152 +127,160 @@
             <div class="project-index">03</div>
             <div class="project-content">
               <div class="project-meta"><span>Computer vision</span><span>Applied ML</span></div>
-              <h3>Dynamic Object Tracking Pipeline</h3>
-              <p>
-                A real-time vision workflow for detecting and tracking moving
-                objects, with an emphasis on reliable inference and practical
-                deployment constraints.
-              </p>
-              <ul class="tag-list" aria-label="Technologies used">
-                <li>Python</li>
-                <li>OpenCV</li>
-                <li>Object Detection</li>
-                <li>Tracking</li>
-              </ul>
+              <h3>Dynamic Object-Tracking Pipeline</h3>
+              <p>A computer-vision workflow for detecting and tracking moving objects, built with attention to reliable inference and practical deployment constraints.</p>
+              <ul class="tag-list"><li>Python</li><li>YOLO</li><li>OpenCV</li><li>Detection</li><li>Tracking</li></ul>
+              <button class="text-button project-action" type="button" data-modal-open="vision-case">View case study <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M4 10h12M11 5l5 5-5 5" /></svg></button>
             </div>
-            <div class="project-visual vision-visual" aria-hidden="true">
-              <div class="camera-grid"></div>
-              <div class="track-box box-one"><span>01</span></div>
-              <div class="track-box box-two"><span>02</span></div>
-              <div class="crosshair"></div>
-            </div>
+            <div class="project-visual vision-visual" aria-hidden="true"><div class="camera-grid"></div><div class="track-box box-one"><span>01</span></div><div class="track-box box-two"><span>02</span></div><div class="crosshair"></div></div>
           </article>
         </div>
       </section>
 
-      <section class="profile section" aria-label="Professional profile">
+      <section class="profile section" id="experience" aria-labelledby="profile-title">
         <div class="container">
           <div class="section-heading reveal">
-            <div>
-              <p class="eyebrow"><span></span> Profile</p>
-              <h2>Technical depth, product thinking.</h2>
-            </div>
-            <p>
-              I care about clear problem definition, evidence-led decisions,
-              and systems that remain understandable after deployment.
-            </p>
+            <div><p class="eyebrow"><span></span> Experience &amp; approach</p><h2 id="profile-title">Technical depth. Clear communication.</h2></div>
+            <p>I combine hands-on engineering with a teaching background: define the problem clearly, verify assumptions, and make complex systems understandable.</p>
           </div>
 
-          <div class="profile-grid">
-            <section class="profile-panel experience-panel reveal" id="experience" aria-labelledby="experience-title">
-              <p class="panel-label">Experience</p>
-              <h3 id="experience-title">AI/ML Developer</h3>
-              <div class="experience-company">
-                <span>ABIS Food & Protein Pvt. Ltd.</span>
-                <span>Current</span>
+          <div class="story-grid">
+            <article class="about-card reveal">
+              <p class="panel-label">About me</p>
+              <h3>From teaching AI to building it.</h3>
+              <p>I am an AI/ML Developer and computer-science postgraduate focused on bridging complex data systems and useful applications. My mathematics foundation supports analytical thinking; my teaching experience shaped how I communicate and document technical work.</p>
+              <div class="principles">
+                <span>Verify before assuming</span><span>Design for deployment</span><span>Keep systems explainable</span>
               </div>
-              <p>
-                Building enterprise AI solutions across RAG, machine learning,
-                computer vision, and internal automation—from exploration and
-                data pipelines through deployment.
-              </p>
-              <div class="experience-rule"></div>
-              <p class="experience-note">
-                Previously: teaching experience with a focus on making complex
-                concepts easier to understand.
-              </p>
-            </section>
+            </article>
 
-            <section class="profile-panel skills-panel reveal" id="skills" aria-labelledby="skills-title">
-              <p class="panel-label">Skills</p>
-              <h3 id="skills-title">Tools I work with</h3>
-              <div class="skills-groups">
-                <div>
-                  <h4>AI & ML</h4>
-                  <p>RAG · NLP · Forecasting · Computer Vision · LLMs</p>
-                </div>
-                <div>
-                  <h4>Engineering</h4>
-                  <p>Python · SQL · REST APIs · Git · Linux</p>
-                </div>
-                <div>
-                  <h4>Data & Deployment</h4>
-                  <p>PostgreSQL · Vector Databases · Docker · On-premise AI</p>
-                </div>
-              </div>
-            </section>
+            <ol class="timeline reveal">
+              <li class="timeline-item">
+                <div class="timeline-marker" aria-hidden="true"></div>
+                <p class="timeline-date">May 2025 — Present</p>
+                <h3>AI/ML Developer</h3>
+                <p class="timeline-org">ABIS Food &amp; Protein Pvt. Ltd. (IB Group)</p>
+                <ul><li>Build secure, on-premise RAG workflows for confidential documents.</li><li>Engineer retrieval, ingestion, vector-database, and local-model workflows.</li><li>Design PostgreSQL data layers for branch-level forecasting using SAP data.</li></ul>
+              </li>
+              <li class="timeline-item">
+                <div class="timeline-marker" aria-hidden="true"></div>
+                <p class="timeline-date">March 2023 — 2024</p>
+                <h3>AI Teacher</h3>
+                <p class="timeline-org">Yugantar Public School, Rajnandgaon</p>
+                <ul><li>Taught AI through practical examples and hands-on learning.</li><li>Translated technical concepts into accessible classroom activities.</li></ul>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
 
-            <section class="profile-panel resume-panel reveal" id="resume" aria-labelledby="resume-title">
-              <p class="panel-label">Resume</p>
-              <h3 id="resume-title">The short version</h3>
-              <p>
-                AI/ML developer with hands-on experience turning business
-                problems into secure, deployable AI systems.
-              </p>
-              <dl class="resume-facts">
-                <div><dt>Current role</dt><dd>AI/ML Developer</dd></div>
-                <div><dt>Experience</dt><dd>Development + AI teaching</dd></div>
-                <div><dt>Education</dt><dd>M.Tech, AI & ML · 2026</dd></div>
-              </dl>
-              <button class="text-button" type="button" data-resume-modal-open>
-                Print / save resume
-                <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M4 10h12M11 5l5 5-5 5" /></svg>
-              </button>
-            </section>
+      <section class="skills-section section" id="skills" aria-labelledby="skills-title">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div><p class="eyebrow"><span></span> Technical toolkit</p><h2 id="skills-title">Skills connected to shipped work.</h2></div>
+            <p>Grouped by how I use them—not by percentage bars or unsupported proficiency scores.</p>
+          </div>
+          <div class="expertise-grid">
+            <article class="expertise-card reveal"><span class="expertise-number">01</span><h3>Generative AI &amp; RAG</h3><p>RAG, NLP, prompt design, embeddings, semantic retrieval, reranking, vector databases, local LLMs, RAGFlow</p><a href="#projects">Evidence: Enterprise RAG case study</a></article>
+            <article class="expertise-card reveal"><span class="expertise-number">02</span><h3>Machine Learning</h3><p>Forecasting, feature engineering, model evaluation, XGBoost, MLForecast, experiment design</p><a href="#projects">Evidence: Price prediction case study</a></article>
+            <article class="expertise-card reveal"><span class="expertise-number">03</span><h3>Computer Vision</h3><p>YOLO, OpenCV, object detection, dynamic tracking, inference pipelines, deployment constraints</p><a href="#projects">Evidence: Tracking case study</a></article>
+            <article class="expertise-card reveal"><span class="expertise-number">04</span><h3>Data &amp; Deployment</h3><p>Python, SQL, PostgreSQL, REST APIs, SAP integration, Git, Linux, Docker, on-premise deployment</p><a href="#experience">Evidence: Professional experience</a></article>
+          </div>
+        </div>
+      </section>
 
-            <section class="profile-panel contact-panel reveal" id="contact" aria-labelledby="contact-title">
-              <p class="panel-label">Contact</p>
-              <h3 id="contact-title">Have a useful AI problem?</h3>
-              <p>
-                I’m open to conversations about applied AI, ML engineering,
-                and thoughtful technical collaborations.
-              </p>
-              <a class="button button-dark" data-email-link href="mailto:your.email@example.com">
-                <span data-email-text>your.email@example.com</span>
-                <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M4 10h12M11 5l5 5-5 5" /></svg>
-              </a>
-              <div class="social-links" aria-label="Social links">
-                <a href="https://github.com/Sakshissahu" target="_blank" rel="noreferrer">GitHub</a>
-                <a href="https://www.linkedin.com/in/sakshi-sahu-667452278/" target="_blank" rel="noreferrer">LinkedIn</a>
-              </div>
-            </section>
+      <section class="resume-section" id="resume" aria-labelledby="resume-section-title">
+        <div class="resume-shell container reveal">
+          <div>
+            <p class="eyebrow"><span></span> Resume</p>
+            <h2 id="resume-section-title">The complete profile, in one page.</h2>
+            <p>Experience, education, projects, and technical skills—formatted for quick review and applicant-tracking systems.</p>
+          </div>
+          <div class="resume-actions">
+            <button class="button button-primary" type="button" data-modal-open="resume-modal">Preview resume</button>
+            <a class="text-button resume-direct" href="./Sakshi_Sahu_AI_ML_Resume.pdf?v=portfolio-link-20260720" target="_blank" rel="noopener noreferrer">Open PDF <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M4 10h12M11 5l5 5-5 5" /></svg></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section section" id="contact" aria-labelledby="contact-title">
+        <div class="contact-shell container reveal">
+          <div>
+            <p class="eyebrow"><span></span> Contact</p>
+            <h2 id="contact-title">Have a useful AI problem?</h2>
+            <p>I’m open to conversations about applied AI, ML engineering, RAG, computer vision, forecasting, and thoughtful technical collaborations.</p>
+          </div>
+          <div class="contact-actions">
+            <a class="button button-primary" data-email-link href="mailto:sakshisahu3315@gmail.com"><span data-email-text>sakshisahu3315@gmail.com</span><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
+            <button class="button button-quiet" type="button" data-modal-open="resume-modal">Preview resume</button>
+            <div class="contact-links"><a href="https://github.com/Sakshissahu" target="_blank" rel="noreferrer">GitHub</a><a href="https://www.linkedin.com/in/sakshi-sahu-667452278/" target="_blank" rel="noreferrer">LinkedIn</a></div>
           </div>
         </div>
       </section>
     </main>
 
-    <dialog class="resume-modal" data-resume-modal aria-labelledby="resume-modal-title">
-      <div class="resume-modal__panel">
-        <div class="resume-modal__header">
-          <h2 id="resume-modal-title">Resume Preview</h2>
-          <button class="resume-modal__close" type="button" data-resume-modal-close aria-label="Close resume preview">
-            Close
-          </button>
+    <footer class="site-footer"><div class="container"><p>Designed around clarity. Built for change.</p><p>© <span data-year></span> Sakshi Sahu</p></div></footer>
+
+    <dialog class="portfolio-modal case-modal" id="rag-case" aria-labelledby="rag-case-title">
+      <div class="modal-panel"><div class="modal-header"><div><span>Case study 01 · Enterprise AI</span><h2 id="rag-case-title">Secure Enterprise RAG Assistant</h2></div><button class="modal-close" type="button" data-modal-close aria-label="Close case study">×</button></div>
+        <div class="architecture-flow" role="img" aria-label="RAG architecture"><span>Documents</span><i>→</i><span>Ingestion</span><i>→</i><span>Embeddings</span><i>→</i><span>Retrieval</span><i>→</i><span>Reranking</span><i>→</i><span>Local LLM</span></div>
+        <div class="case-summary"><span>Private enterprise system</span><span>On-premise deployment</span><span>Multilingual retrieval</span><span>Grounded responses</span></div>
+        <div class="case-grid">
+          <section><h3>Business problem</h3><p>Employees need reliable answers from confidential internal documents, while the source material must remain inside controlled company infrastructure.</p></section>
+          <section><h3>Core constraints</h3><p>On-premise deployment, confidential documents, multilingual questions, incomplete source coverage, and strict protection against unsupported answers.</p></section>
+          <section><h3>My responsibilities</h3><p>Design retrieval and ingestion workflows, manage vector-database behavior, integrate reranking and local LLMs, and support Docker-based deployment.</p></section>
+          <section><h3>Ingestion design</h3><p>Parse documents, create controlled chunks, attach source metadata, generate embeddings, and index content through repeatable ingestion workflows.</p></section>
+          <section><h3>Retrieval strategy</h3><p>Use semantic retrieval and reranking to select the strongest supporting context before response generation. Missing evidence must not become a guessed answer.</p></section>
+          <section><h3>Response design</h3><p>Build grounded prompts around retrieved context, preserve source traceability, and support multilingual access without weakening evidence requirements.</p></section>
+          <section><h3>Deployment approach</h3><p>Run the stack locally using Docker, local language models, vector search, and controlled data services so confidential content is not sent to external AI providers.</p></section>
+          <section><h3>Validation focus</h3><p>Test retrieval relevance, unsupported-question refusal, source grounding, document-ingestion consistency, and multilingual behavior before scaling usage.</p></section>
+          <section><h3>Current outcome</h3><p>A privacy-first RAG architecture with maintainable ingestion, evidence-grounded generation, and clear boundaries for information absent from documents.</p></section>
         </div>
-        <iframe
-          class="resume-modal__preview"
-          src="./Sakshi_Sahu_AI_ML_Resume.pdf?v=one-page-20260720"
-          title="Sakshi Sahu resume preview"
-        ></iframe>
-        <div class="resume-modal__actions">
-          <a
-            class="button button-dark resume-modal__print"
-            href="./Sakshi_Sahu_AI_ML_Resume.pdf?v=one-page-20260720"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Print / save
-          </a>
-          <button class="text-button" type="button" data-resume-modal-close>Close</button>
+        <p class="confidential-note">Confidential project: architecture is described at a safe level; internal data, documents, and implementation details are not published.</p>
+      </div>
+    </dialog>
+
+    <dialog class="portfolio-modal case-modal" id="forecast-case" aria-labelledby="forecast-case-title">
+      <div class="modal-panel"><div class="modal-header"><div><span>Case study 02 · Forecasting</span><h2 id="forecast-case-title">Branch-Level Price Prediction</h2></div><button class="modal-close" type="button" data-modal-close aria-label="Close case study">×</button></div>
+        <div class="architecture-flow layers-flow" role="img" aria-label="Forecasting data architecture"><span>SAP RFS</span><span>Sales</span><span>Inquiry</span><span>Price</span><i>→</i><span>Raw</span><i>→</i><span>Clean</span><i>→</i><span>Master</span><i>→</i><span>Forecast</span></div>
+        <div class="case-summary"><span>9 branches</span><span>4 SAP sources</span><span>PostgreSQL pipeline</span><span>Daily forecasting</span></div>
+        <div class="case-grid">
+          <section><h3>Business goal</h3><p>Predict daily price separately for each branch using operational supply, demand, availability, and historical price signals.</p></section>
+          <section><h3>Verified scope</h3><p>Nine isolated branches with four primary SAP sources: ready-for-sale, sales, inquiry, and price data.</p></section>
+          <section><h3>Raw data layer</h3><p>Preserve source records in PostgreSQL so every transformation remains auditable and the original SAP extracts are never overwritten.</p></section>
+          <section><h3>Clean data layer</h3><p>Prepare separate governed datasets for each source. Remove null records where required, retain legitimate duplicates, and exclude only physically impossible values.</p></section>
+          <section><h3>Master modelling layer</h3><p>Combine the approved branch, date, price, ready-for-sale, inquiry, and sales signals into one model-ready table with consistent keys and time alignment.</p></section>
+          <section><h3>Branch strategy</h3><p>Branches are operationally isolated. Training and evaluation will respect branch boundaries instead of assuming one pattern represents every location.</p></section>
+          <section><h3>Candidate modelling</h3><p>Time-series baselines, MLForecast, and tree-based approaches such as XGBoost remain candidates. Selection depends on backtesting evidence.</p></section>
+          <section><h3>Evaluation plan</h3><p>Use time-based validation, branch-wise error reporting, baseline comparison, and leakage checks before any production recommendation.</p></section>
+          <section><h3>Current stage</h3><p>Data understanding and PostgreSQL architecture are in progress. No final model or accuracy claim will be published before controlled evaluation.</p></section>
         </div>
       </div>
     </dialog>
 
-    <footer class="site-footer">
-      <div class="container">
-        <p>Designed around clarity. Built for change.</p>
-        <p>© <span data-year></span> Sakshi Sahu</p>
+    <dialog class="portfolio-modal case-modal" id="vision-case" aria-labelledby="vision-case-title">
+      <div class="modal-panel"><div class="modal-header"><div><span>Case study 03 · Computer Vision</span><h2 id="vision-case-title">Dynamic Object Tracking</h2></div><button class="modal-close" type="button" data-modal-close aria-label="Close case study">×</button></div>
+        <div class="vision-demo" role="img" aria-label="Object tracking pipeline illustration"><div class="demo-frame"><span class="demo-box one">ID 01</span><span class="demo-box two">ID 02</span><i class="demo-path"></i></div><div class="demo-steps"><span>Video input</span><i>→</i><span>Detection</span><i>→</i><span>Association</span><i>→</i><span>Tracked output</span></div></div>
+        <div class="case-summary"><span>Python</span><span>YOLO</span><span>OpenCV</span><span>Detection + tracking</span></div>
+        <div class="case-grid">
+          <section><h3>Problem</h3><p>Detect moving objects in video and preserve stable identities as they move between frames.</p></section>
+          <section><h3>My responsibilities</h3><p>Build the Python inference workflow, connect detection and tracking stages, inspect failure cases, and keep the pipeline deployment-aware.</p></section>
+          <section><h3>Input stage</h3><p>Read video or camera frames through OpenCV, normalize the input flow, and prepare frames consistently for inference.</p></section>
+          <section><h3>Detection stage</h3><p>Use a YOLO-based detector to locate objects and return bounding boxes, confidence values, and class information for each frame.</p></section>
+          <section><h3>Tracking stage</h3><p>Associate detections across consecutive frames so each object retains an identity instead of being treated as a new detection every time.</p></section>
+          <section><h3>Reliability focus</h3><p>Examine missed detections, unstable identities, occlusion, confidence thresholds, frame rate, and practical inference limitations.</p></section>
+          <section><h3>Output stage</h3><p>Render tracked identities and bounding boxes, preserve structured results, and keep visualization separate from core inference logic.</p></section>
+          <section><h3>Evaluation plan</h3><p>Measure detection and tracking performance against a defined test set before publishing precision, recall, FPS, or tracking-quality claims.</p></section>
+          <section><h3>Engineering outcome</h3><p>A modular computer-vision pipeline that connects video input, object detection, identity association, and tracked output.</p></section>
+        </div>
       </div>
-    </footer>
+    </dialog>
+
+    <dialog class="portfolio-modal resume-modal" id="resume-modal" aria-labelledby="resume-modal-title">
+      <div class="modal-panel resume-panel"><div class="modal-header"><div><span>One-page resume</span><h2 id="resume-modal-title">Resume preview</h2></div><button class="modal-close" type="button" data-modal-close aria-label="Close resume preview">×</button></div>
+        <iframe class="resume-preview" src="./Sakshi_Sahu_AI_ML_Resume.pdf?v=portfolio-link-20260720" title="Sakshi Sahu resume preview"></iframe>
+        <div class="modal-actions"><a class="button button-primary" href="./Sakshi_Sahu_AI_ML_Resume.pdf?v=portfolio-link-20260720" target="_blank" rel="noopener noreferrer">Print / save</a><button class="button modal-secondary" type="button" data-modal-close>Close</button></div>
+      </div>
+    </dialog>
   </body>
 </html>

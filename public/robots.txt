@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sakshissahu.github.io/sakshi-ai-portfolio/sitemap.xml
