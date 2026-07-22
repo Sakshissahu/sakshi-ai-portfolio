@@ -140,7 +140,7 @@
       <section class="profile section" id="experience" aria-labelledby="profile-title">
         <div class="container">
           <div class="section-heading reveal">
-            <div><p class="eyebrow"><span></span> Experience &amp; approach</p><h2 id="profile-title">Technical depth. Clear communication.</h2></div>
+            <div><p class="eyebrow"><span></span> Experience &amp; approach</p><h2 id="profile-title"><span>Technical depth.</span><span>Clear communication.</span></h2></div>
             <p>I combine hands-on engineering with a teaching background: define the problem clearly, verify assumptions, and make complex systems understandable.</p>
           </div>
 
@@ -224,17 +224,25 @@
     <dialog class="portfolio-modal case-modal" id="rag-case" aria-labelledby="rag-case-title">
       <div class="modal-panel"><div class="modal-header"><div><span>Case study 01 · Enterprise AI</span><h2 id="rag-case-title">Secure Enterprise RAG Assistant</h2></div><button class="modal-close" type="button" data-modal-close aria-label="Close case study">×</button></div>
         <div class="architecture-flow" role="img" aria-label="RAG architecture"><span>Documents</span><i>→</i><span>Ingestion</span><i>→</i><span>Embeddings</span><i>→</i><span>Retrieval</span><i>→</i><span>Reranking</span><i>→</i><span>Local LLM</span></div>
-        <div class="case-summary"><span>Private enterprise system</span><span>On-premise deployment</span><span>Multilingual retrieval</span><span>Grounded responses</span></div>
+        <div class="case-summary"><span>Completed</span><span>Private repository &amp; demo</span><span>On-premise deployment</span><span>Observed response time: 4–8 seconds</span></div>
+        <section class="case-visuals" aria-labelledby="rag-visuals-title">
+          <div class="case-visuals-heading"><div><span>Product evidence</span><h3 id="rag-visuals-title">From secure access to grounded answers</h3></div><p>Portfolio-safe screens recreated from the completed private system. Company branding, usernames, filenames, and dates are anonymized.</p></div>
+          <div class="case-visual-grid">
+            <figure class="case-visual case-visual-wide"><img src="./case-studies/rag/chat-interface.png" alt="Anonymized secure document chatbot answering a knowledge-base question" loading="lazy" decoding="async"><figcaption><strong>Grounded chat experience</strong><span>Document-supported answers through a focused conversational interface.</span></figcaption></figure>
+            <figure class="case-visual"><img src="./case-studies/rag/secure-login.png" alt="Anonymized secure chatbot login screen" loading="lazy" decoding="async"><figcaption><strong>Secure access</strong><span>Authenticated entry protects the private enterprise workspace.</span></figcaption></figure>
+            <figure class="case-visual"><img src="./case-studies/rag/knowledge-base.png" alt="Anonymized knowledge-base document management screen" loading="lazy" decoding="async"><figcaption><strong>Managed knowledge base</strong><span>Controlled ingestion and parsing for 37 internal documents.</span></figcaption></figure>
+          </div>
+        </section>
         <div class="case-grid">
           <section><h3>Business problem</h3><p>Employees need reliable answers from confidential internal documents, while the source material must remain inside controlled company infrastructure.</p></section>
           <section><h3>Core constraints</h3><p>On-premise deployment, confidential documents, multilingual questions, incomplete source coverage, and strict protection against unsupported answers.</p></section>
-          <section><h3>My responsibilities</h3><p>Design retrieval and ingestion workflows, manage vector-database behavior, integrate reranking and local LLMs, and support Docker-based deployment.</p></section>
+          <section><h3>My responsibilities</h3><p>Designed retrieval and ingestion workflows, managed search and reranking behavior, integrated a local LLM, and supported Docker-based deployment.</p></section>
           <section><h3>Ingestion design</h3><p>Parse documents, create controlled chunks, attach source metadata, generate embeddings, and index content through repeatable ingestion workflows.</p></section>
           <section><h3>Retrieval strategy</h3><p>Use semantic retrieval and reranking to select the strongest supporting context before response generation. Missing evidence must not become a guessed answer.</p></section>
           <section><h3>Response design</h3><p>Build grounded prompts around retrieved context, preserve source traceability, and support multilingual access without weakening evidence requirements.</p></section>
-          <section><h3>Deployment approach</h3><p>Run the stack locally using Docker, local language models, vector search, and controlled data services so confidential content is not sent to external AI providers.</p></section>
+          <section><h3>Technology stack</h3><p>Python, Docker, Elasticsearch, MySQL, MinIO, Redis, TEI, and a local LLM—deployed within controlled infrastructure so confidential content is not sent to external AI providers.</p></section>
           <section><h3>Validation focus</h3><p>Test retrieval relevance, unsupported-question refusal, source grounding, document-ingestion consistency, and multilingual behavior before scaling usage.</p></section>
-          <section><h3>Current outcome</h3><p>A privacy-first RAG architecture with maintainable ingestion, evidence-grounded generation, and clear boundaries for information absent from documents.</p></section>
+          <section><h3>Completed outcome</h3><p>A working privacy-first assistant with maintainable ingestion, evidence-grounded generation, and responses typically observed in 4–8 seconds during internal use.</p></section>
         </div>
         <p class="confidential-note">Confidential project: architecture is described at a safe level; internal data, documents, and implementation details are not published.</p>
       </div>

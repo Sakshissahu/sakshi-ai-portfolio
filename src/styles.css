@@ -456,6 +456,11 @@ button {
   letter-spacing: -0.06em;
 }
 
+#profile-title span {
+  display: block;
+  white-space: nowrap;
+}
+
 .section-heading > p {
   margin: 0;
   color: #a9a8a2;
@@ -1110,6 +1115,10 @@ button {
     font-size: 3.15rem;
   }
 
+  #profile-title span {
+    white-space: normal;
+  }
+
   .project-card {
     min-height: 0;
     grid-template-columns: 1fr;
@@ -1674,6 +1683,86 @@ body.modal-open {
   font-weight: 800;
 }
 
+.case-visuals {
+  margin: 0 0 30px;
+  padding: 26px;
+  background: linear-gradient(145deg, rgba(99, 91, 255, 0.12), rgba(17, 17, 19, 0.96) 46%);
+  border: 1px solid rgba(129, 117, 255, 0.28);
+  border-radius: 20px;
+}
+
+.case-visuals-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(250px, 0.8fr);
+  gap: 28px;
+  align-items: end;
+  margin-bottom: 22px;
+}
+
+.case-visuals-heading span {
+  color: #9d95ff;
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.case-visuals-heading h3 {
+  margin: 8px 0 0;
+  font-size: clamp(1.35rem, 2.4vw, 2.15rem);
+  font-weight: 610;
+  letter-spacing: -0.045em;
+}
+
+.case-visuals-heading p {
+  margin: 0;
+  color: #aaa9b3;
+  font-size: 0.76rem;
+  line-height: 1.6;
+}
+
+.case-visual-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.case-visual {
+  margin: 0;
+  overflow: hidden;
+  background: #0b0b0f;
+  border: 1px solid rgba(157, 149, 255, 0.2);
+  border-radius: 14px;
+}
+
+.case-visual-wide { grid-column: 1 / -1; }
+
+.case-visual img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 8.1;
+  object-fit: cover;
+  object-position: top center;
+  background: #09090d;
+}
+
+.case-visual figcaption {
+  display: grid;
+  gap: 5px;
+  padding: 15px 17px 17px;
+}
+
+.case-visual figcaption strong {
+  color: #eeeef3;
+  font-size: 0.78rem;
+}
+
+.case-visual figcaption span {
+  color: #9695a0;
+  font-size: 0.69rem;
+  line-height: 1.5;
+}
+
 .case-grid section {
   min-height: 180px;
   padding: 25px;
@@ -1801,6 +1890,10 @@ body.modal-open {
   .resume-panel { grid-template-rows: auto minmax(360px, 70vh) auto; }
   .modal-actions { flex-direction: column; }
   .modal-actions .button { width: 100%; }
+  .case-visuals { padding: 16px; }
+  .case-visuals-heading,
+  .case-visual-grid { grid-template-columns: 1fr; }
+  .case-visual-wide { grid-column: auto; }
 }
 
 @media print {
