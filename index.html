@@ -127,9 +127,9 @@
             <div class="project-index">03</div>
             <div class="project-content">
               <div class="project-meta"><span>Computer vision</span><span>Applied ML</span></div>
-              <h3>Dynamic Object-Tracking Pipeline</h3>
-              <p>A computer-vision workflow for detecting and tracking moving objects, built with attention to reliable inference and practical deployment constraints.</p>
-              <ul class="tag-list"><li>Python</li><li>YOLO</li><li>OpenCV</li><li>Detection</li><li>Tracking</li></ul>
+              <h3>Chick Counting &amp; Tracking Pipeline</h3>
+              <p>A computer-vision workflow that detects chicks in video, follows them across frames, and applies line-crossing logic to avoid repeated counts.</p>
+              <ul class="tag-list"><li>Python</li><li>YOLO</li><li>OpenCV</li><li>Detection</li><li>Tracking</li><li>Counting</li></ul>
               <button class="text-button project-action" type="button" data-modal-open="vision-case">View case study <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M4 10h12M11 5l5 5-5 5" /></svg></button>
             </div>
             <div class="project-visual vision-visual" aria-hidden="true"><div class="camera-grid"></div><div class="track-box box-one"><span>01</span></div><div class="track-box box-two"><span>02</span></div><div class="crosshair"></div></div>
@@ -183,7 +183,7 @@
           <div class="expertise-grid">
             <article class="expertise-card reveal"><span class="expertise-number">01</span><h3>Generative AI &amp; RAG</h3><p>RAG, NLP, prompt design, embeddings, semantic retrieval, reranking, vector databases, local LLMs, RAGFlow</p><a href="#projects">Evidence: Enterprise RAG case study</a></article>
             <article class="expertise-card reveal"><span class="expertise-number">02</span><h3>Machine Learning</h3><p>Forecasting, feature engineering, model evaluation, XGBoost, MLForecast, experiment design</p><a href="#projects">Evidence: Price prediction case study</a></article>
-            <article class="expertise-card reveal"><span class="expertise-number">03</span><h3>Computer Vision</h3><p>YOLO, OpenCV, object detection, dynamic tracking, inference pipelines, deployment constraints</p><a href="#projects">Evidence: Tracking case study</a></article>
+            <article class="expertise-card reveal"><span class="expertise-number">03</span><h3>Computer Vision</h3><p>YOLO, OpenCV, object detection, dynamic tracking, line-crossing logic, inference pipelines</p><a href="#projects">Evidence: Chick-counting case study</a></article>
             <article class="expertise-card reveal"><span class="expertise-number">04</span><h3>Data &amp; Deployment</h3><p>Python, SQL, PostgreSQL, REST APIs, SAP integration, Git, Linux, Docker, on-premise deployment</p><a href="#experience">Evidence: Professional experience</a></article>
           </div>
         </div>
@@ -267,19 +267,32 @@
     </dialog>
 
     <dialog class="portfolio-modal case-modal" id="vision-case" aria-labelledby="vision-case-title">
-      <div class="modal-panel"><div class="modal-header"><div><span>Case study 03 · Computer Vision</span><h2 id="vision-case-title">Dynamic Object Tracking</h2></div><button class="modal-close" type="button" data-modal-close aria-label="Close case study">×</button></div>
-        <div class="vision-demo" role="img" aria-label="Object tracking pipeline illustration"><div class="demo-frame"><span class="demo-box one">ID 01</span><span class="demo-box two">ID 02</span><i class="demo-path"></i></div><div class="demo-steps"><span>Video input</span><i>→</i><span>Detection</span><i>→</i><span>Association</span><i>→</i><span>Tracked output</span></div></div>
-        <div class="case-summary"><span>Python</span><span>YOLO</span><span>OpenCV</span><span>Detection + tracking</span></div>
+      <div class="modal-panel"><div class="modal-header"><div><span>Case study 03 · Computer Vision</span><h2 id="vision-case-title">Chick Counting &amp; Tracking</h2></div><button class="modal-close" type="button" data-modal-close aria-label="Close case study">×</button></div>
+        <div class="vision-demo" aria-label="Chick-counting architecture">
+          <div class="demo-steps vision-pipeline"><span>Video input</span><i>→</i><span>Chick detection</span><i>→</i><span>Frame-to-frame tracking</span><i>→</i><span>Line crossing</span><i>→</i><span>Final count</span></div>
+        </div>
+        <div class="case-summary"><span>Python</span><span>YOLO</span><span>OpenCV</span><span>Detection + tracking</span><span>Line-crossing count</span></div>
+        <section class="case-visuals" aria-labelledby="vision-visuals-title">
+          <div class="case-visuals-heading">
+            <div><span>Real project evidence</span><h3 id="vision-visuals-title">Training data &amp; annotation samples</h3></div>
+            <p>These genuine training-batch samples show chicks labeled for model learning. Final deployment screenshots are unavailable, so these images are not presented as inference or counting results.</p>
+          </div>
+          <div class="case-visual-grid vision-sample-grid">
+            <figure class="case-visual"><img src="./case-studies/chick-counting/training-sample-01.jpg" alt="Annotated chick training batch sample one" loading="lazy"><figcaption><strong>Training sample 01</strong><span>Dense chick annotations used to prepare the detector.</span></figcaption></figure>
+            <figure class="case-visual"><img src="./case-studies/chick-counting/training-sample-02.jpg" alt="Annotated chick training batch sample two" loading="lazy"><figcaption><strong>Training sample 02</strong><span>Varied chick positions and partial overlap represented in the dataset.</span></figcaption></figure>
+            <figure class="case-visual case-visual-wide"><img src="./case-studies/chick-counting/training-sample-03.jpg" alt="Annotated chick training batch sample three" loading="lazy"><figcaption><strong>Training sample 03</strong><span>Additional labeled scenes supporting visual variation during training.</span></figcaption></figure>
+          </div>
+        </section>
         <div class="case-grid">
-          <section><h3>Problem</h3><p>Detect moving objects in video and preserve stable identities as they move between frames.</p></section>
-          <section><h3>My responsibilities</h3><p>Build the Python inference workflow, connect detection and tracking stages, inspect failure cases, and keep the pipeline deployment-aware.</p></section>
-          <section><h3>Input stage</h3><p>Read video or camera frames through OpenCV, normalize the input flow, and prepare frames consistently for inference.</p></section>
-          <section><h3>Detection stage</h3><p>Use a YOLO-based detector to locate objects and return bounding boxes, confidence values, and class information for each frame.</p></section>
-          <section><h3>Tracking stage</h3><p>Associate detections across consecutive frames so each object retains an identity instead of being treated as a new detection every time.</p></section>
-          <section><h3>Reliability focus</h3><p>Examine missed detections, unstable identities, occlusion, confidence thresholds, frame rate, and practical inference limitations.</p></section>
-          <section><h3>Output stage</h3><p>Render tracked identities and bounding boxes, preserve structured results, and keep visualization separate from core inference logic.</p></section>
-          <section><h3>Evaluation plan</h3><p>Measure detection and tracking performance against a defined test set before publishing precision, recall, FPS, or tracking-quality claims.</p></section>
-          <section><h3>Engineering outcome</h3><p>A modular computer-vision pipeline that connects video input, object detection, identity association, and tracked output.</p></section>
+          <section><h3>Problem</h3><p>Count chicks moving through a video scene while preventing the same chick from being counted repeatedly across consecutive frames.</p></section>
+          <section><h3>My responsibilities</h3><p>Prepare annotated data, build the Python inference workflow, connect detection and tracking, implement counting logic, and inspect failure cases.</p></section>
+          <section><h3>Input stage</h3><p>Read recorded or camera video through OpenCV and prepare frames consistently for model inference.</p></section>
+          <section><h3>Detection stage</h3><p>Use a YOLO-based model to locate chicks in each frame and return bounding boxes with confidence values.</p></section>
+          <section><h3>Tracking stage</h3><p>Associate detections across consecutive frames so a chick keeps one identity while moving through the scene.</p></section>
+          <section><h3>Counting stage</h3><p>Apply a virtual line-crossing rule to tracked trajectories and increment the count only when a valid crossing occurs.</p></section>
+          <section><h3>Reliability focus</h3><p>Inspect missed detections, duplicate tracks, occlusion, crowded scenes, confidence thresholds, and false line crossings.</p></section>
+          <section><h3>Evidence boundary</h3><p>The available visuals document training annotations. No accuracy, FPS, or final count is claimed because the original deployment outputs are unavailable.</p></section>
+          <section><h3>Engineering outcome</h3><p>A modular workflow connecting video ingestion, chick detection, identity tracking, line-crossing events, and an accumulated count.</p></section>
         </div>
       </div>
     </dialog>

@@ -1799,6 +1799,15 @@ body.modal-open {
   margin-block: 30px;
 }
 
+.vision-pipeline {
+  padding: 26px;
+  border: 1px solid rgba(216, 255, 95, 0.16);
+}
+
+.vision-sample-grid .case-visual img {
+  aspect-ratio: 1;
+}
+
 .demo-frame {
   position: relative;
   min-height: 240px;
